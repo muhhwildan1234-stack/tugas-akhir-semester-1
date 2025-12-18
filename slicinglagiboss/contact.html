@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <script src="https:/cdn.tailwindcss.com"></script>
+  </head>
+  <body class="pt-20">
+    <div class="container">
+      <header
+        class="bg-purple-900 text-white shadow-md fixed top-0 left-0 w-full z-50"
+      >
+        <div
+          class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+        >
+          <div class="font-extrabold text-lg tracking-wide">UMA RACING</div>
+
+          <nav class="hidden md:flex gap-8 font-semibold">
+            <a href="index.html" class="hover:text-gray-200">Home</a>
+            <a href="product.html" class="hover:text-gray-200">Product</a>
+            <a href="about.html" class="hover:text-gray-200">About</a>
+            <a href="contact.html" class="hover:text-gray-200">Contact</a>
+          </nav>
+          <button class="md:hidden text-3xl">☰</button>
+        </div>
+      </header>
+
+      <!-- CONTACT SECTION -->
+      <main class="py-10 md:py-14">
+        <div class="max-w-3xl mx-auto px-4 mb-8 text-center">
+          <h1 class="text-2xl md:text-3xl font-bold mb-2">Contact Us</h1>
+          <p class="text-sm md:text-base text-slate-600">
+            Have questions? We’d love to hear from you.
+          </p>
+        </div>
+
+        <!-- FORM -->
+        <section class="max-w-3xl mx-auto px-4 mb-10">
+          <div
+            class="bg-white rounded-2xl shadow-md border border-slate-200 p-6 md:p-8 transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+          >
+            <form class="space-y-4">
+              <!-- Full Name -->
+              <div class="space-y-1 text-sm">
+                <label class="block font-semibold text-slate-700"
+                  >Full Name</label
+                >
+                <input
+                  type="text"
+                  placeholder="Wildan Maulana"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="space-y-1 text-sm">
+                <label class="block font-semibold text-slate-700"
+                  >Email Address</label
+                >
+                <input
+                  type="email"
+                  placeholder="muhhwildan1234@gmail.com"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
+                />
+              </div>
+
+              <!-- Message -->
+              <div class="space-y-1 text-sm">
+                <label class="block font-semibold text-slate-700"
+                  >Message</label
+                >
+                <textarea
+                  rows="5"
+                  placeholder="How can we help you?"
+                  class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
+                ></textarea>
+              </div>
+
+              <!-- Button -->
+              <button
+                type="submit"
+                class="w-full mt-2 inline-flex items-center justify-center rounded-md bg-red-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-700 transition-colors"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </section>
+
+        <!-- CONTACT INFO CARDS -->
+        <section class="max-w-4xl mx-auto px-4 mb-14">
+          <div class="grid gap-4 md:grid-cols-3">
+            <!-- Email -->
+            <div
+              class="bg-white rounded-2xl shadow-md border border-slate-200 px-6 py-6 text-centertransform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+            >
+              <div
+                class="w-12 h-12 mx-auto mb-3 rounded-full bg-indigo-900 flex items-center justify-center text-white text-xl"
+              >
+                ✉
+              </div>
+              <h3 class="font-semibold mb-1">Email</h3>
+              <p class="text-xs text-slate-600">info@umaracing.com</p>
+            </div>
+
+            <!-- Phone -->
+            <div
+              class="bg-white rounded-2xl shadow-md border border-slate-200 px-6 py-6 text-center transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+            >
+              <div
+                class="w-12 h-12 mx-auto mb-3 rounded-full bg-red-600 flex items-center justify-center text-white text-xl"
+              >
+                ☎
+              </div>
+              <h3 class="font-semibold mb-1">Phone</h3>
+              <p class="text-xs text-slate-600">+1 (555) 123-4567</p>
+            </div>
+
+            <!-- Location -->
+            <div
+              class="bg-white rounded-2xl shadow-md border border-slate-200 px-6 py-6 text-center transform transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+            >
+              <div
+                class="w-12 h-12 mx-auto mb-3 rounded-full bg-indigo-900 flex items-center justify-center text-white text-xl"
+              >
+                📍
+              </div>
+              <h3 class="font-semibold mb-1">Location</h3>
+              <p class="text-xs text-slate-600">123 Racing St, Speed City</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="bg-purple-900 text-white pt-10 pb-5">
+        <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+          <div>
+            <h3 class="font-bold text-lg mb-2">UMA RACING</h3>
+            <p class="text-sm text-gray-200">
+              High-performance racing parts and accessories for professional
+              racers.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="font-semibold mb-3">Quick Links</h3>
+            <ul class="space-y-1 text-sm">
+              <li><a href="index.html" class="hover:underline">Home</a></li>
+              <li>
+                <a href="product.html" class="hover:underline">Products</a>
+              </li>
+              <li><a href="about.html" class="hover:underline">About</a></li>
+              <li>
+                <a href="contact.html" class="hover:underline">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="font-semibold mb-3">Contact Us</h3>
+            <ul class="space-y-1 text-sm">
+              <li>Email: info@umaracing.com</li>
+              <li>Phone: +1 (555) 123-4567</li>
+              <li>Address: 123 Racing St, Speed City</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="text-center text-xs text-gray-300 mt-6">
+          © 2025 UMA Racing. All rights reserved.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
